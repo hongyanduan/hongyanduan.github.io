@@ -40,3 +40,16 @@ footer{background:#193a3c;color:#ecf3f1;font-size:.92rem}footer .shell{padding:1
   .edu thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.edu tbody,.edu tr,.edu tbody th,.edu td{display:block}
   .edu tr{border-top:1px solid var(--line);padding:.65rem 0}.edu tbody th,.edu td{padding:.06rem 0;border:none}
 }
+
+.profile-links {display:flex;align-items:center;gap:.45rem .8rem;flex-wrap:wrap;margin-top:.85rem}
+.profile-links span {font-weight:600;color:var(--muted)}
+.profile-links small {color:var(--muted);font-size:.85rem}
+.event {border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,29%) minmax(0,1fr);gap:3%;padding:1.55rem 0}
+.event-date {color:var(--muted);font-variant-numeric:tabular-nums}
+.event h2 {font:500 clamp(1.3rem,2vw,1.8rem)/1.35 var(--serif);margin:.2rem 0 .45rem}
+.photo-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1.5rem}
+.photo-grid figure {margin:0}
+.photo-slot {aspect-ratio:4/3;display:grid;place-items:center;background:var(--sea);border:1px solid var(--line);color:var(--muted)}
+.photo-grid figcaption {margin-top:.55rem;font-weight:600}
+.photo-grid img {display:block;width:100%;height:auto}
+@media (max-width:680px) {.event{grid-template-columns:1fr;gap:.45rem;padding:1.2rem 0}}
